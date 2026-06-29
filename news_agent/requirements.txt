@@ -1,0 +1,5 @@
+akshare>=1.13.0
+pandas>=2.0
+pyyaml
+requests
+beautifulsoup4

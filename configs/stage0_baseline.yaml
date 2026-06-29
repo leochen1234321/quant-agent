@@ -1,0 +1,81 @@
+# Stage 0 Baseline 配置
+# 用于验证Qlib基础设施正确性
+
+qlib:
+    provider: alpha208
+    region: cn
+    redis: {}
+
+data_handler_config:
+    start_time: 2020-01-01
+    end_time: 2024-12-31
+    fit_start_time: 2020-01-01
+    fit_end_time: 2023-12-31
+
+    instruments: csi300  # 先用沪深300验证
+
+    # 数据预处理
+    infer_processors:
+        - class: RobustZScoreNorm
+          kwargs:
+              fields_group: feature
+              clip_outlier: true
+              std_min: 0.01
+
+        - class: Fillna
+          kwargs:
+              fields_group: feature
+
+    learn_processors:
+        - class: DropnaLabel
+
+        - class: CSRankNorm
+          kwargs:
+              fields_group: label
+
+    # 标签定义：5日远期收益
+    label: ["Ref($close, -6) / Ref($close, -1) - 1"]
+
+task:
+    model:
+        class: LGBModel
+        module_path: qlib.contrib.model.gbdt
+
+    dataset:
+        class: DatasetH
+        module_path: qlib.data.dataset
+
+    # 训练配置
+    record_setting:
+        - class: SignalRecord
+          module_path: qlib.workflow.record
+
+    # 回测配置
+    executor:
+        class: SimulatorExecutor
+        module_path: qlib.backtest.executor
+        kwargs:
+            time_per_step: day
+            generate_portfolio_metrics: true
+
+    portfolio_strategy:
+        class: TopkDropoutStrategy
+        module_path: qlib.contrib.strategy.signal_strategy
+        kwargs:
+            signal:
+                - class: LiquidFactor
+                  module_path: qlib.contrib.strategy.signal_strategy
+            topk: 30
+            n_drop: 5
+            method: "weight"  # 等权或按score加权
+
+    backtest:
+        start_time: 2024-01-01
+        end_time: 2024-12-31
+        account: 100000000
+        exchange_kwargs:
+            limit_threshold: 0.095  # 涨跌幅限制
+            deal_price: close
+            open_cost: 0.0003  # 双边交易成本
+            close_cost: 0.0013  # 卖出时加印花税
+            min_cost: 5

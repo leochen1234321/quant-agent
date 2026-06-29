@@ -1,0 +1,167 @@
+{
+  "description": "持仓信息配置文件 - 东方财富网页自动抓取更新",
+  "last_update": "2026-05-15",
+  "holdings": [
+    {
+      "code": "000338",
+      "name": "潍柴动力",
+      "quantity": 1700,
+      "entry_price": 21.705,
+      "profit_amount": 21242.0,
+      "market_value": 58140.0,
+      "profit_pct": 57.567,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "000567",
+      "name": "海德股份",
+      "quantity": 4300,
+      "entry_price": 6.841,
+      "profit_amount": -1768.0,
+      "market_value": 27649.0,
+      "profit_pct": -6.008,
+      "entry_date": "2026-05-08"
+    },
+    {
+      "code": "000783",
+      "name": "长江证券",
+      "quantity": 2400,
+      "entry_price": 8.252,
+      "profit_amount": 811.0,
+      "market_value": 20616.0,
+      "profit_pct": 4.096,
+      "entry_date": "2026-05-08"
+    },
+    {
+      "code": "000980",
+      "name": "众泰汽车",
+      "quantity": 11400,
+      "entry_price": 2.62,
+      "profit_amount": 1249.0,
+      "market_value": 31122.0,
+      "profit_pct": 4.199,
+      "entry_date": "2026-05-08"
+    },
+    {
+      "code": "002046",
+      "name": "国机精工",
+      "quantity": 300,
+      "entry_price": 51.787,
+      "profit_amount": 1618.0,
+      "market_value": 17154.0,
+      "profit_pct": 10.414,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "002989",
+      "name": "中天精装",
+      "quantity": 900,
+      "entry_price": 32.506,
+      "profit_amount": -167.0,
+      "market_value": 29088.0,
+      "profit_pct": -0.572,
+      "entry_date": "2026-05-08"
+    },
+    {
+      "code": "159513",
+      "name": "纳指大成",
+      "quantity": 34800,
+      "entry_price": 1.417,
+      "profit_amount": 11534.37,
+      "market_value": 60830.4,
+      "profit_pct": 23.359,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "159937",
+      "name": "黄金9999",
+      "quantity": 1900,
+      "entry_price": 10.257,
+      "profit_amount": -922.47,
+      "market_value": 18564.9,
+      "profit_pct": -4.738,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "600765",
+      "name": "中航重机",
+      "quantity": 2600,
+      "entry_price": 19.005,
+      "profit_amount": -8046.84,
+      "market_value": 41366.0,
+      "profit_pct": -16.285,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "600862",
+      "name": "中航高科",
+      "quantity": 700,
+      "entry_price": 25.947,
+      "profit_amount": -3897.18,
+      "market_value": 14266.0,
+      "profit_pct": -21.455,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "603122",
+      "name": "合富中国",
+      "quantity": 2100,
+      "entry_price": 18.663,
+      "profit_amount": -7859.4,
+      "market_value": 31332.0,
+      "profit_pct": -20.056,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "603212",
+      "name": "赛伍技术",
+      "quantity": 2700,
+      "entry_price": 17.19,
+      "profit_amount": -5967.46,
+      "market_value": 40446.0,
+      "profit_pct": -12.856,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "603296",
+      "name": "华勤技术",
+      "quantity": 200,
+      "entry_price": 90.206,
+      "profit_amount": 4898.82,
+      "market_value": 22940.0,
+      "profit_pct": 27.153,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "603686",
+      "name": "福龙马",
+      "quantity": 1400,
+      "entry_price": 26.664,
+      "profit_amount": -11471.37,
+      "market_value": 25858.0,
+      "profit_pct": -30.731,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "603698",
+      "name": "航天工程",
+      "quantity": 700,
+      "entry_price": 39.008,
+      "profit_amount": 491.73,
+      "market_value": 27797.0,
+      "profit_pct": 1.8,
+      "entry_date": "2026-04-01"
+    },
+    {
+      "code": "603888",
+      "name": "新华网",
+      "quantity": 800,
+      "entry_price": 23.906,
+      "profit_amount": -3205.19,
+      "market_value": 15920.0,
+      "profit_pct": -16.757,
+      "entry_date": "2026-04-01"
+    }
+  ],
+  "watchlist": []
+}

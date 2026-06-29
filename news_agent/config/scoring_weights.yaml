@@ -1,0 +1,56 @@
+# 消息面打分权重配置
+
+# 最终分数合成
+# final_score = algo_weight * algo_score + news_weight * news_score
+final_score:
+  algo_weight: 0.7  # 算法分数权重
+  news_weight: 0.3  # 消息面分数权重
+
+# 基础消息面分数权重 (basic_news_score)
+basic:
+  # 新闻情绪分数权重 (0-50分)
+  sentiment_max: 50
+
+  # 信息密度加分 (0-10分)
+  info_density_max: 10
+
+  # 板块热度权重 (0-30分)
+  sector_heat_weight: 0.3
+
+  # 板块周期位置加成
+  cycle_bonus:
+    启动: 10
+    加速: 8
+    高位: -5
+    退潮: -10
+    低位: 0
+
+  # 龙头股加成
+  leader_bonus: 5
+
+  # 红旗扣分
+  red_flag_penalty: -8
+  red_flag_max: -30
+
+  # 催化剂加分
+  catalyst_bonus: 4
+  catalyst_max: 20
+
+# 深度挖掘调整
+deep_dig:
+  # 置信度权重 (对调整值的影响程度)
+  confidence_weight: 1.0
+
+  # 致命红旗扣分
+  critical_penalty: -40
+
+# 深挖筛选条件
+deep_dig_trigger:
+  min_score: 70        # 高分阈值，值得深挖确认
+  max_score: 30        # 低分阈值，值得深挖确认风险
+  red_flags: 1         # 出现N个红旗即深挖
+
+# 候选股配置
+candidates:
+  top_n: 20            # 从推理结果取前N只
+  min_algo_score: 50   # 最低算法分数阈值

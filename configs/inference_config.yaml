@@ -1,0 +1,15 @@
+# 在线推理策略配置
+
+# 持仓管理
+target_positions: 20      # 目标持仓数量
+min_hold_days: 10         # 最小持仓天数（自然日）
+
+# 预测平滑
+rolling_window: 3         # Score平滑滚动窗口（越大越稳定，换手率越低）
+
+# 调仓频率
+rebalance_freq: weekly    # 调仓频率: daily/weekly/monthly
+
+# 回测区间
+backtest_start_date: "2025-01-01"  # 回测开始日期 (格式: YYYY-MM-DD, 留空则使用全部数据)
+backtest_end_date: null   # 回测结束日期 (格式: YYYY-MM-DD, 留空则使用全部数据)

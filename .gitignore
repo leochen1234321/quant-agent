@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Qlib
+.qlib/
+~/.qlib/
+
+# Data
+data/raw/*.csv
+data/llm_factors/*.parquet
+*.csv
+*.parquet
+*.h5
+*.pkl
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cache & Session
+data/cache/
+data/browser_session/
+
+# Local settings
+.claude/settings.local.json
+
+# Raw scraped data (news_agent/)
+news_agent/data/raw/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (可选择性忽略)
+reports/*.png
+reports/*.html
